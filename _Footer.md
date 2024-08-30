@@ -1,1 +1,1 @@
-AkinduID
+This is the footer. I don't have anything to put here yet
