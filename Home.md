@@ -13,4 +13,8 @@ Libraries: OpenCV
 Hardware: Webcam/Camera Dev Board
 Development Environment: VSCode, Arduino IDE
 
-[Week 1 - Search and compare hardware platforms and camera options]
+[Week 1 - Search and compare hardware platforms and camera options](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-1-%E2%80%90-Search-and-compare-hardware-options-and-camera-options)
+
+[Week 2 - Interfacing OV7670 Camera with Arduino](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-2-%E2%80%90-Interfacing-OV7670-Camera-Module-with-Arduino)
+
+[Week 3 - Week 3 ‐ Interfacing Raspberry Pi Camera Module and Servos Motors](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-3-%E2%80%90-Interfacing-Raspberry-Pi-Camera-Module-and-Servos-Motors)
