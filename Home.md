@@ -17,4 +17,4 @@ Development Environment: VSCode, Arduino IDE
 
 [Week 2 - Interfacing OV7670 Camera with Arduino](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-2-%E2%80%90-Interfacing-OV7670-Camera-Module-with-Arduino)
 
-[Week 3 - Week 3 ‐ Interfacing Raspberry Pi Camera Module and Servos Motors](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-3-%E2%80%90-Interfacing-Raspberry-Pi-Camera-Module-and-Servos-Motors)
+[Week 3 ‐ Interfacing Raspberry Pi Camera Module and Servos Motors](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-3-%E2%80%90-Interfacing-Raspberry-Pi-Camera-Module-and-Servos-Motors)
