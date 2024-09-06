@@ -9,10 +9,14 @@
 * 680 Ohm Resistor 
 
 ## Wiring
-necessary connections to get the camera running and configured by the Arduino. 
+### Part 1
+Necessary connections to get the camera running and configured by the Arduino. 
 <div class="image-container">
 <img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/ov7670arduino1.webp width=500>
 </div>
+
+### Part 2
+
 connecting pixel data inputs. Pixels are streamed from the camera one byte at a time. Each pixel consists of two bytes that are read sequentially.
 <div class="image-container">
 <img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/ov7670arduino2.webp width=500>
@@ -20,5 +24,11 @@ connecting pixel data inputs. Pixels are streamed from the camera one byte at a 
 
 ## Schematic
 <div class="image-container">
-<img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/ov7670schem.png width=400>
+<img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/ov7670schem.png width=500>
 </div>
+
+Uploaded a code to get the camera feed to plugin which was featured on a tutorial and the video stream did not get captured well due to using outdated libraries of the pulgin
+
+## Next Steps
+* Using an ESP32 Board to get a video stream to the web browser via WiFi
+* Pausing Option 5 and start Option 4
