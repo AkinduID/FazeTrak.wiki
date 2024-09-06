@@ -4,6 +4,9 @@
 ### Components
 * Arduino Uno R3
 * OV7670 Camera Module
+* 10k Resisot x2
+* 1k Resistor
+* 680 Ohm Resistor 
 
 ## Wiring
 necessary connections to get the camera running and configured by the Arduino. 
