@@ -75,5 +75,11 @@ The main concerns with this option are
 | Raspberry Pi + Pi Camera              | Flexible, capable of handling image processing tasks, popular platform | Moderate cost, potential overheating, adds complexity with SBC and desktop application     |
 | OV7670 Camera Module + Arduino/ESP32   | Very affordable, basic functionality                                   | Limited image quality, processing power, interfacing complexity, potential performance issues |
 
+##Conclusions
+I have recognized following options as the most feasible options with descending order
+* Option 1
+* Option 5
+* Option 4
+
 ## Next Steps
 Currently I have chosen to follow along options 4 and 5 simultaneously while considering the possibility of option 1.
