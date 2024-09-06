@@ -117,6 +117,8 @@ Can't receive frame (stream end?). Exiting.
 Successfully closed video stream and windows.
 ```
 
+## Next Steps
+
 ### Decision to Pause OpenCV Camera Integration
 
 I attempted to fix this issue by lowering the frame rate and resolution, but this conflicted with the project’s goal of creating a face-tracking webcam, which requires a video stream of average quality for effective face recognition.
