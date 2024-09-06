@@ -105,6 +105,7 @@ finally:
     cv2.destroyAllWindows()
     print("Successfully closed video stream and windows.")
 ```
+Unfortunately, this code encountered a memory allocation issue:
 
 ```shell
 pi@raspberrypi:~/cam $ python3 opencvCam.py
