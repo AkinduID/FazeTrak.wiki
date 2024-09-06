@@ -1,6 +1,6 @@
 # Goal
-achieve basic functionality of raspberry pi camera and servo motor
-using opecv with raspberry pi camera
+* achieve basic functionality of raspberry pi camera and servo motor
+* using opecv with raspberry pi camera
 
 ## Components
 
@@ -119,7 +119,7 @@ Successfully closed video stream and windows.
 
 ## Next Steps
 
-### Decision to Pause OpenCV Camera Integration
+### Decision to Pause Option 4
 
 I attempted to fix this issue by lowering the frame rate and resolution, but this conflicted with the project’s goal of creating a face-tracking webcam, which requires a video stream of average quality for effective face recognition.
 
