@@ -1,6 +1,21 @@
-for the 2nd weeek of my project i tried interfacing the ov7670 camera with arduino. 
-for that i refered this tutorial
-https://circuitjournal.com/arduino-OV7670-to-pc
+# Goal
+* interface OV7670 Camera Module with arduino and achive the basic functionality of the camera
 
-Arduino Uno R3
-OV7670 Camera Module
+### Components
+* Arduino Uno R3
+* OV7670 Camera Module
+
+## Wiring
+necessary connections to get the camera running and configured by the Arduino. 
+<div class="image-container">
+<img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/ov7670arduino1.webp width=500>
+</div>
+connecting pixel data inputs. Pixels are streamed from the camera one byte at a time. Each pixel consists of two bytes that are read sequentially.
+<div class="image-container">
+<img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/ov7670arduino2.webp width=500>
+</div>
+
+## Schematic
+<div class="image-container">
+<img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/ov7670schem.png width=400>
+</div>
