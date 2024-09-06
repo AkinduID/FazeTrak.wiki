@@ -116,14 +116,16 @@ pi@raspberrypi:~/cam $ python3 opencvCam.py
 Can't receive frame (stream end?). Exiting.
 Successfully closed video stream and windows.
 ```
+I attempted to fix this issue by lowering the frame rate and resolution, but this conflics with the project’s goal of creating a face-tracking webcam, which requires a video stream of average quality and good framerate.
+
+## Conlclusions
+* Raspberry Pi does not have sufficient power to achieve the required functionality of the project.
 
 ## Next Steps
 
-### Decision to Pause Option 4
-
-I attempted to fix this issue by lowering the frame rate and resolution, but this conflicted with the project’s goal of creating a face-tracking webcam, which requires a video stream of average quality for effective face recognition.
+* Pause following Option 4 and get started with Option 1
+* Study OpenCV Cascade Classifiers
 
 ### Reasons for Pausing:
-* Reducing frame rate and resolution would negatively affect the camera’s suitability for facial tracking.
-
+* Reducing frame rate and resolution would negatively affect the camera’s suitability for facial tracking nad webcam functionality.
 * Resolving this issue would require significant time investment, which could be better spent on achieving the basic project goals using a standard USB webcam.
