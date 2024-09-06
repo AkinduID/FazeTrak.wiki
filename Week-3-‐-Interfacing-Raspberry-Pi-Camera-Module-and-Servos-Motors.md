@@ -4,9 +4,10 @@
 
 ## Components
 
-* Raspberry pi 4 model b - 2gb ram with raspberrry pi(bookworm)
-* Raspberry pi noir camera v2
-* sg90 servo motor
+* Raspberry pi 4 model B - 2GB RAM with raspberrry pi(bookworm)
+* Raspberry Pi Cooling Fan
+* Raspberry Pi Noir Camera v2
+* SG90 Servo Motor (Mounted to the Bracket)
 
 <div class = "image-container">
 <img src = https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/rpi4.jpg width = "200">
@@ -105,7 +106,7 @@ finally:
     cv2.destroyAllWindows()
     print("Successfully closed video stream and windows.")
 ```
-Unfortunately, this code encountered a memory allocation issue:
+Unfortunately, this code encountered a memory allocation issue. Most likely due to the row memory of the Raspberry Pi Board.
 
 ```shell
 pi@raspberrypi:~/cam $ python3 opencvCam.py
