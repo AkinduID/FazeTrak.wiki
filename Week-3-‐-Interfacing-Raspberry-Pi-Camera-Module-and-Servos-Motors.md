@@ -1,6 +1,4 @@
-# Interfacing raspberry pi camera module and servo motors with raspberry pi model 4 board.
-
-## Goal
+# Goal
 achieve basic functionality of raspberry pi camera and servo motor
 using opecv with raspberry pi camera
 
