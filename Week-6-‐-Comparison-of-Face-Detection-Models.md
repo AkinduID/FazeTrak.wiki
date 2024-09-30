@@ -7,6 +7,7 @@
 * MediaPipe BlazeFace
 * MediaPipe Holistics
 * MTCNN
+
 To assess the performance of various face detection methods, I ran four models on a stock video of a man speaking. The system captured 11 frames and calculated the time taken by each model to recognize the man's face. These times were then plotted against the frames, and the average time for each model was calculated. Finally, a comparative graph of the average time taken by each model was generated to analyze their performance.
 In this analysis, the primary focus was on evaluating the speed of the models. Accuracy was not explicitly tested, as the goal was to determine which model could detect faces the fastest for real-time applications.
 
