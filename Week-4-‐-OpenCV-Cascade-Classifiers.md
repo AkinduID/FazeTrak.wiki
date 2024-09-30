@@ -79,5 +79,5 @@ void loop() {
 
 ## Next Steps
 * Integrate the facial detection system with servo motor control for real-time face tracking.
-* Test face detection using YOLO and Caffe models to compare accuracy and performance against Haar Cascade Classifiers.
+* Test face detection using other models to compare accuracy and performance against Haar Cascade Classifiers.
 * Evaluate which model offers the best balance between speed and accuracy for the project’s requirements.
