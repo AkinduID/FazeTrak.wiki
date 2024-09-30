@@ -1,6 +1,6 @@
 # Goals
 * Compare and evaluate several face detection models
-* Optimize Servo Movements
+
 
 ## Models
 * Haar Cascades
