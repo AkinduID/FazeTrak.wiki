@@ -45,10 +45,11 @@ The Multi-task Cascaded Convolutional Neural Network (MTCNN) is a widely used fa
 </div>
 
 ## Conclusions
-* BlazeFace offers the best accuracy and speed
-* Holistics Comes in the second place in terms of speed. Accuracy is at the level of BlazeFace.
-* Haar Cascades are poor in both accuracy and speed relative to  BlazeFace and Holistics
-* MTCNN has a high accuracy but lacks speed compared to other methods
+* BlazeFace is the fastest model, likely due to its SSD architecture and design specifically for short-range face detection. This makes it ideal for real-time face detection, though it is limited to close-range scenarios.
+* Holistics is the second fastest and is not restricted to short ranges like BlazeFace.
+* Haar Cascades offer moderate speed.
+* MTCNN has the slowest processing speed.
+* In terms of accuracy, MTCNN performs the best. BlazeFace and Holistics have a similar moderate level accuracy, while Haar Cascades have the lowest accuracy.
 
 ## Next Steps
 * Replace cascade classifier method with BlazeFace or Holistics. 
