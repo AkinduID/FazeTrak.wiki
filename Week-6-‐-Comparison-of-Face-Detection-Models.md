@@ -2,12 +2,6 @@
 * Compare and evaluate several face detection models
 * Optimize Servo Movements
 
-### Components
-* 720p Webcam
-* Arduino Uno R3
-* SG90 Servo Motor x2
-* Servo pan and tilt bracket
-
 ### Models
 * Haar Cascades
 * MediaPipe BlazeFace
