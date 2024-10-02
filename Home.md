@@ -24,3 +24,9 @@ This project aims to develop a face tracking webcam. The system will detect and 
 [Week 3 ‐ Interfacing Raspberry Pi Camera Module and Servos Motors](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-3-%E2%80%90-Interfacing-Raspberry-Pi-Camera-Module-and-Servos-Motors)
 
 [Week 4 - OpenCV Cascade Classifiers](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-4-%E2%80%90-OpenCV-Cascade-Classifiers)
+
+[Week 5 ‐ Integration of face recognition and servo controls](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-5-%E2%80%90-Integration-of-face-recognition-and-servo-controls)
+
+[Week 6 ‐ Comparison of Face Detection Models](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-6-%E2%80%90-Comparison-of-Face-Detection-Models)
+
+[Week 7 ‐ Optimizing Servo Movements](https://github.com/AkinduID/Face-Tracking-WebCam/wiki/Week-7-%E2%80%90-Optimizing-Servo-Movements)
