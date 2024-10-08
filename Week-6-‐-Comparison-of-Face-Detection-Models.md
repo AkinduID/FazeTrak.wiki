@@ -52,6 +52,6 @@ The Multi-task Cascaded Convolutional Neural Network (MTCNN) is a widely used fa
 * In terms of accuracy, MTCNN performs the best. BlazeFace and Holistics have a similar moderate level accuracy, while Haar Cascades have the lowest accuracy.
 
 ## Next Steps
-* Replace cascade classifier method with BlazeFace or Holistics. 
-* Choose BlazeFace or Holistics based on the ease of usage.
+* Replace cascade classifier method with BlazeFace. 
+* Add gesture control feature and virtual cam integration.
 * Optimize Servo Movements.
