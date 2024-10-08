@@ -12,12 +12,11 @@
 ### Gesture Control
 The MediaPipe library offers built-in functionality for hand gesture recognition, making it advantageous as it supports both face and hand gesture detection within a single library. Leveraging this feature, I implemented the ability to lock the face in the frame by detecting a closed palm (fist) gesture and to release the lock with an open palm gesture.
 ```python
-############################################################################################
 import mediapipe
-############################################################################################
+# ..............................................................................................................
 mp_hands = mp.solutions.hands # Initialize MediaPipe Hands model
 hand_detector = mp_hands.Hands(min_detection_confidence=0.5, min_tracking_confidence=0.5)
-############################################################################################
+# ..............................................................................................................
 def detect_hand_gesture(hand_landmarks):
     """Detects if the hand is showing an open palm (lock) or fist (unlock)."""
     if hand_landmarks:
@@ -34,9 +33,9 @@ def detect_hand_gesture(hand_landmarks):
         elif index_tip < thumb_tip and middle_tip < thumb_tip and ring_tip < thumb_tip and pinky_tip < thumb_tip:
             return "unlock"
     return None
-############################################################################################
+# ..............................................................................................................
 hand_results = hand_detector.process(image_rgb)
-############################################################################################
+# ..............................................................................................................
         if hand_results.multi_hand_landmarks:
             for hand_landmarks in hand_results.multi_hand_landmarks:
                 mp_drawings.draw_landmarks(image_bgr, hand_landmarks, mp_hands.HAND_CONNECTIONS)
@@ -45,7 +44,7 @@ hand_results = hand_detector.process(image_rgb)
                     face_locked = True
                 elif gesture == "unlock":
                     face_locked = False
-############################################################################################
+# ..............................................................................................................
 ```
 
 ### Virtual Camera
