@@ -78,6 +78,6 @@ cv2.destroyAllWindows()
 * The pyvirtualcam library enabled real-time video broadcasting to other applications, facilitating effective face tracking.
 
 ## Next Steps
-* Improve servo movements furthur
+* Improve servo movements further
 * Improve gestures
 
