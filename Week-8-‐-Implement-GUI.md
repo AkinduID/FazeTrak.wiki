@@ -10,7 +10,7 @@
 
 
 ## Conclusions
-
+* PyQT proved to be fast and flexible for my purpose
 
 ## Next Steps
 * Improve servo movements further
