@@ -9,7 +9,10 @@
 * 720p Webcam
 * Arduino Uno R3
 * SG90 Servo Motor x2
-* Servo pan and tilt bracket
+
+## Libraries and Models
+* OpenCV
+* Haar Cascade Files
 
 After testing options 4 and 5, I concluded that option 1 is the best for my purpose. I purchased a low-cost 720p webcam, removed the casing, and discovered that it fits perfectly on the servo bracket. I conducted separate tests for the servos and the facial recognition system.
 
