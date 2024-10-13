@@ -151,5 +151,5 @@ Using the above codes, I managed to achieve basic face tracking feature.
 * YOLO inference speed is slow. therefore a fast model is required.
 
 ## Next Steps
-* Try out Blazeface. an object detection model
+* Try out other Face Detection Methods
 * Modify the arduino code to smoothen servo movements
