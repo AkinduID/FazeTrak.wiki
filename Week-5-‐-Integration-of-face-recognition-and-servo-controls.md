@@ -10,6 +10,11 @@
 * SG90 Servo Motor x2
 * Servo pan and tilt bracket
 
+## Libraries and Models
+* OpenCV
+* Haar Cascades Files
+* YOLOv8
+
 # Face Tracking 
 
 ## Python Code
@@ -146,5 +151,5 @@ Using the above codes, I managed to achieve basic face tracking feature.
 * YOLO inference speed is slow. therefore a fast model is required.
 
 ## Next Steps
-* try out Blazeface. an object detection model
-* Modify the srduino code to smoothen servo movements
+* Try out Blazeface. an object detection model
+* Modify the arduino code to smoothen servo movements
