@@ -3,13 +3,13 @@
 * Add gesture control to lock and unlock faces
 * Use virtual camera feature to send the video feed to other software
 
-## Components
+### Hardware Components
 * 720p Webcam
 * Arduino Uno R3
 * SG90 Servo Motor x2
 * Servo pan and tilt bracket
 
-## Libraries and Models
+### Libraries and Models
 * OpenCV
 * MediaPipe Holistics
 * MediaPipe Hand Detection Model
