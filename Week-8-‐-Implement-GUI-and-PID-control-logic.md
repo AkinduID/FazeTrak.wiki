@@ -1,5 +1,6 @@
 # Goals
 * Implement Simple GUI
+* Implemnt PID control logic in track face function
 
 
 ## GUI Libraries
@@ -9,7 +10,7 @@
 
 I initially attempted to implement a GUI using Streamlit, leveraging my previous experience with it. However, since Streamlit is web-based, it didn't meet my requirements. I then explored Kivy and PyQt, ultimately finding that PyQt is much more flexible and faster.
 
-### Sample Code
+### PyQt GUI
 This sample code demonstrates how to use PyQt as a GUI framework to display a webcam stream in a window
 ```Python
 from PyQt5 import QtWidgets
@@ -67,11 +68,72 @@ The following image shows the simple GUI that was created for the main Program.
   <img src="https://github.com/AkinduID/Face-Tracking-WebCam/blob/main/Assets/simplegui.png" width="400" alt="Simple GUI" />
 </div>
 
+### PID control logic
+```python
+#----------------------------------------------------------------------------------------
+Kp = 0.02  # Proportional gain
+Ki = 0.001  # Integral gain
+Kd = 0.05 # Derivative gain
+
+# Initialize PID state variables
+integral_pan = 0
+integral_tilt = 0
+previous_error_pan = 0
+previous_error_tilt = 0
+
+def track_face_pid(face_center_x, face_center_y):
+    global pan_angle, tilt_angle
+    global integral_pan, integral_tilt, previous_error_pan, previous_error_tilt
+    
+    # Calculate the error from the center positions
+    pan_error = abs(center_x - face_center_x)
+    tilt_error = abs(center_y - face_center_y)
+
+    # Calculate the integral term
+    integral_pan += pan_error
+    integral_pan = max(-10, min(10, integral_pan))
+    integral_tilt += tilt_error
+    integral_tilt = max(-10, min(10, integral_tilt))
+
+    # Calculate the derivative term
+    derivative_pan = pan_error - previous_error_pan
+    derivative_tilt = tilt_error - previous_error_tilt
+
+    # Calculate PID output
+    pan_output = Kp * pan_error + Ki * integral_pan + Kd * derivative_pan
+    tilt_output = Kp * tilt_error + Ki * integral_tilt + Kd * derivative_tilt
+
+    # Update previous error
+    previous_error_pan = pan_error
+    previous_error_tilt = tilt_error
+
+    if face_center_x < center_x - tolerance:
+        # pan_angle -= horizontal_step  # Move left min 0
+        pan_angle = max(pan_min, min(pan_max, int(pan_angle-pan_output)))
+    elif face_center_x > center_x + tolerance:
+        # pan_angle += horizontal_step  # Move right max 180
+        pan_angle = max(pan_min, min(pan_max, int(pan_angle+pan_output)))
+
+    # Tilt servo control (vertical)
+    if face_center_y < center_y - tolerance:
+        # tilt_angle -= vertical_step  # Move up min 0
+        tilt_angle = max(tilt_min, min(tilt_max, int(tilt_angle-tilt_output)))
+    elif face_center_y > center_y + tolerance:
+        # tilt_angle += vertical_step  # Move down max 180
+        tilt_angle = max(tilt_min, min(tilt_max, int(tilt_angle+tilt_output)))
+
+    # Send angles to Arduino
+    move_servos(pan_angle, tilt_angle)
+#--------------------------------------------------------------------------------
+```
+
 ## Conclusions
 * PyQT proved to be fast and flexible for my purpose
+* PID control logic did not make a significant change in camera movement compared to the stepwise logic I used earlier. 
+* PID parameters need further tuning.
 
 ## Next Steps
-* Improve servo movements further
+* Improve servo movements.
 * Add error handling logic to main program
 * Add functionality to detect webcam ad microcontroller to main program
 * Improve gestures
