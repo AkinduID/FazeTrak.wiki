@@ -93,4 +93,5 @@ cv2.destroyAllWindows()
 ## Next Steps
 * Improve servo movements further
 * Improve gestures
+* Implement a simple GUI
 
