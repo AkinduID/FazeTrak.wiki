@@ -72,6 +72,8 @@ The following image shows the simple GUI that was created for the main Program.
 
 ## Next Steps
 * Improve servo movements further
+* Add error handling logic to main program
+* Add functionality to detect webcam ad microcontroller to main program
 * Improve gestures
 * Improve GUI
 
