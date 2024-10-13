@@ -9,6 +9,12 @@
 * SG90 Servo Motor x2
 * Servo pan and tilt bracket
 
+## Libraries and Models
+* OpenCV
+* MediaPipe Holistics
+* MediaPipe Hand Detection Model
+* pyvirtualcamera
+
 ## Gesture Control
 The MediaPipe library offers built-in functionality for hand gesture recognition, making it advantageous as it supports both face and hand gesture detection within a single library. Leveraging this feature, I implemented the ability to lock the face in the frame by detecting a closed palm (fist) gesture and to release the lock with an open palm gesture.
 ```python
