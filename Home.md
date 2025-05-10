@@ -1,4 +1,4 @@
-# Welcome to the EyeRiz wiki!
+# Welcome to the FazeTrak wiki!
 
 ## Project Overview
 This project aims to develop a face tracking webcam. The system will detect and track faces in real-time, providing a robust solution for applications requiring automated monitoring and human-computer interaction. This repository will document the entire development process, from initial planning to final implementation.
